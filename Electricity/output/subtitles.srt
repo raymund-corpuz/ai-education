@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:04,587
+Naisip mo na ba kung paano umiilaw ang bombilya sa isang pindot lamang?
+
+2
+00:00:04,767 --> 00:00:09,953
+Nagsisimula ito sa mga particle na may electric charge, tulad ng mga electron.
+
+3
+00:00:10,133 --> 00:00:15,153
+Ang tuloy-tuloy na pagdaloy ng electric charge ay tinatawag na electric current.
+
+4
+00:00:15,333 --> 00:00:20,853
+Ang baterya ay nagbibigay ng voltage na nagtutulak sa mga electron na gumalaw sa kawad.
+
+5
+00:00:21,033 --> 00:00:25,053
+Kapag sarado ang circuit, may kumpletong daanan ang kuryente.
+
+6
+00:00:25,233 --> 00:00:29,620
+Ginagawang liwanag at init ng bombilya ang enerhiyang elektrikal.
+
+7
+00:00:29,800 --> 00:00:34,987
+Kapag binuksan ang circuit, humihinto ang daloy ng kuryente at namamatay ang ilaw.
+
+8
+00:00:35,167 --> 00:00:38,820
+Ganyan gumagana ang isang simpleng electric circuit!
